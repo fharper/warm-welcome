@@ -1,11 +1,6 @@
 ---
 name: GitHub Actions Validation
-on:
-  workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/**.yml'
-      - '.github/workflows/**.yaml'
+on: [push, workflow_dispatch]
 
 permissions:
   contents: read
