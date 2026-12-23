@@ -1,0 +1,8 @@
+---
+version: 2
+updates:
+  - package-ecosystem: gomod
+    directories:
+      - /.tools/actionlint
+    schedule:
+      interval: weekly
