@@ -11,7 +11,7 @@ jobs:
     steps:
 
       - name: Checkout this repository
-        uses: actions/checkout@v4.1.4
+        uses: actions/checkout@v7.0.1
 
       - name: Download .markdownlint.json
         uses: suisei-cn/actions-download-file@v1.6.1
