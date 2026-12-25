@@ -11,3 +11,9 @@ updates:
       - /.tools/actionlint
     schedule:
       interval: weekly
+
+  - package-ecosystem: pip
+    directories:
+      - /.tools/check-jsonschema
+    schedule:
+      interval: weekly
